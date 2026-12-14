@@ -1,13 +1,13 @@
 {
-    "version": "3.49.3.407",
+    "version": "3.50.0.441",
     "description": "一站式音视频会议解决方案",
     "homepage": "https://meeting.tencent.com/",
     "license": {
         "identifier": "Proprietary",
         "url": "https://meeting.tencent.com/declare.html"
     },
-    "url": "https://updatecdn.meeting.qq.com/cos/54c9b40e6f96de55a1773574d6e8804b/TencentMeeting_0300000000_3.49.3.407_x86_64.publish.officialwebsite.exe#/dl.7z",
-    "hash": "226e4eaa42bcf2114d281b389bd689f4e3f8d1435c186849b4b1c46b483c9301",
+    "url": "https://updatecdn.meeting.qq.com/cos/95d008a86700804484d09909d359e00a/TencentMeeting_0300000000_3.50.0.441_x86_64.publish.officialwebsite.exe#/dl.7z",
+    "hash": "9bb9a0a5e2a0241d3f9997e9298759cb04fe44aab577e51929d34f7134cf91dd",
     "post_install": [
         "Get-ChildItem \"$dir\\`$_*\" | Rename-Item -NewName \"$version\" -Force",
         "Remove-Item \"$dir\\`$*\" -Recurse -Force -ErrorAction SilentlyContinue",
